@@ -25,6 +25,7 @@ const CONTENT_PAGES = [
   'blog-ai-agents-real-estate',
   'blog-ai-voice-agents-real-estate',
   'blog-ai-chatbots-vs-voice-agents-real-estate',
+  'blog-ai-tenant-screening-software-2026',
   'blog-ai-showing-scheduling-software-real-estate-2026',
   'blog-ai-transaction-coordination-real-estate',
   'blog-ai-lead-scoring-real-estate',

@@ -39,7 +39,7 @@ export const HTML = `
 @media(prefers-reduced-motion:reduce){.blog-catpill{transition:none;}.blog-catpill:hover{transform:none;}}
 </style>
 <section class="bg-alt"><div class="container">
-<nav class="blog-catnav" aria-label="Blog categories"><div class="blog-catnav-inner"><a class="blog-catpill" href="#real-estate-crm">Real Estate CRM<span class="cnt">2</span></a><a class="blog-catpill" href="#proptech">PropTech<span class="cnt">12</span></a><a class="blog-catpill" href="#website-development">Website Development<span class="cnt">5</span></a><a class="blog-catpill" href="#mobile-app-development">Mobile Apps<span class="cnt">4</span></a><a class="blog-catpill" href="#ai-development">AI &amp; Software<span class="cnt">3</span></a></div></nav>
+<nav class="blog-catnav" aria-label="Blog categories"><div class="blog-catnav-inner"><a class="blog-catpill" href="#real-estate-crm">Real Estate CRM<span class="cnt">2</span></a><a class="blog-catpill" href="#proptech">PropTech<span class="cnt">13</span></a><a class="blog-catpill" href="#website-development">Website Development<span class="cnt">5</span></a><a class="blog-catpill" href="#mobile-app-development">Mobile Apps<span class="cnt">4</span></a><a class="blog-catpill" href="#ai-development">AI &amp; Software<span class="cnt">3</span></a></div></nav>
 <div class="blog-section" id="real-estate-crm">
 <div class="blog-sec-head"><h2>Real Estate CRM Development</h2><span class="blog-sec-rule"></span></div>
 <p class="blog-sec-blurb">Build, buy or integrate — and what a CRM has to do before agents will actually use it.</p>
@@ -67,7 +67,14 @@ export const HTML = `
 <p class="blog-sec-blurb">AI agents, response times and the software stack brokerages are actually buying in 2026.</p>
 <div class="blog-grid">
 
-      <a class="blog-card blog-card--featured reveal" href="/blog-ai-chatbots-vs-voice-agents-real-estate">
+      <a class="blog-card blog-card--featured reveal" href="/blog-ai-tenant-screening-software-2026">
+        <div class="blog-meta"><span class="blog-tag">AI Tenant Screening</span><span class="blog-date">November 2026 &middot; 12 min read</span></div>
+        <h3>AI Tenant Screening Software in 2026: Real Pricing, the SafeRent Settlement, and the New Rules You Can&rsquo;t Ignore</h3>
+        <p>A $2.2 million settlement over an AI screening score changed what landlords have to document. Real 2026 pricing across six screening platforms, and the new Colorado AI Act rules that apply the moment a score factors into a denial.</p>
+        <span class="blog-read">Read article <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+      </a>
+
+      <a class="blog-card reveal" href="/blog-ai-chatbots-vs-voice-agents-real-estate">
         <div class="blog-meta"><span class="blog-tag">AI Comparison</span><span class="blog-date">November 2026 &middot; 11 min read</span></div>
         <h3>AI Chatbots vs. AI Voice Agents for Real Estate: Which One Does Your Brokerage Actually Need?</h3>
         <p>A 2026 study of 2,198 real inquiries found 68% of website leads and nearly three-quarters of phone leads got no follow-up within 24 hours. Real cost data for both tools, and how to tell which gap is actually costing you deals.</p>
