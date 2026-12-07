@@ -21,35 +21,35 @@ export const PRECHROME = `<div id="global-bg"><img src="https://images.unsplash.
 <div class="cursor-ring" id="cursorRing"></div>`;
 export const HEADER = `<header id="siteHeader">
   <nav class="container">
-    <a class="logo" data-route="home" data-cursor aria-label="Design World Studio — home"><img class="logo-mark" src="/media/dws-logo-icon.png" alt="" aria-hidden="true"><span class="logo-text">Design World Studio</span></a>
+    <a href="/" class="logo" data-route="home" data-cursor aria-label="Design World Studio — home"><img class="logo-mark" src="/media/dws-logo-icon.png" alt="" aria-hidden="true"><span class="logo-text">Design World Studio</span></a>
     <ul class="nav-links">
       <li class="nav-item-services">
-        <a data-route="services" data-cursor>Services</a>
+        <a href="/services" data-route="services" data-cursor>Services</a>
         <div class="mega-menu">
           <div class="mega-menu-cols">
             <div class="mega-col" style="--sv:#4EA83A;">
               <span class="mega-col-label">Web &amp; Software</span>
-              <a class="mega-menu-link" data-route="website-development" data-cursor>
+              <a href="/website-development" class="mega-menu-link" data-route="website-development" data-cursor>
                 <span class="mm-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></span>
                 <span class="mm-text"><b>Website Design &amp; Development</b><small>Cinematic, high-converting sites</small></span>
                 <span class="mm-arrow">→</span>
               </a>
-              <a class="mega-menu-link" data-route="web-app-development" data-cursor>
+              <a href="/web-app-development" class="mega-menu-link" data-route="web-app-development" data-cursor>
                 <span class="mm-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 4v5"/></svg></span>
                 <span class="mm-text"><b>Web App Development</b><small>SaaS, dashboards &amp; portals</small></span>
                 <span class="mm-arrow">→</span>
               </a>
-              <a class="mega-menu-link" data-route="mvp-development" data-cursor>
+              <a href="/mvp-development" class="mega-menu-link" data-route="mvp-development" data-cursor>
                 <span class="mm-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5c2.8 1.8 4.5 5.2 4.5 8.8 0 1.9-.8 3.7-1.7 4.7l-2.8 2.8-2.8-2.8c-.9-1-1.7-2.8-1.7-4.7 0-3.6 1.7-7 4.5-8.8z"/><circle cx="12" cy="10.5" r="1.8"/><path d="M9 17.5l-1.5 3.5 3.5-1.5M15 17.5l1.5 3.5-3.5-1.5"/></svg></span>
                 <span class="mm-text"><b>MVP Development</b><small>Idea to launch-ready, in weeks</small></span>
                 <span class="mm-arrow">→</span>
               </a>
-              <a class="mega-menu-link" data-route="software-development" data-cursor>
+              <a href="/software-development" class="mega-menu-link" data-route="software-development" data-cursor>
                 <span class="mm-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></span>
                 <span class="mm-text"><b>Software Development</b><small>Full-stack, engineered to scale</small></span>
                 <span class="mm-arrow">→</span>
               </a>
-              <a class="mega-menu-link" data-route="cross-platform-development" data-cursor>
+              <a href="/cross-platform-development" class="mega-menu-link" data-route="cross-platform-development" data-cursor>
                 <span class="mm-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg></span>
                 <span class="mm-text"><b>Cross-Platform Development</b><small>One codebase, every platform</small></span>
                 <span class="mm-arrow">→</span>
@@ -57,17 +57,17 @@ export const HEADER = `<header id="siteHeader">
             </div>
             <div class="mega-col" style="--sv:#7ABE6B;">
               <span class="mega-col-label">Mobile Apps</span>
-              <a class="mega-menu-link" data-route="mobile-app-development" data-cursor>
+              <a href="/mobile-app-development" class="mega-menu-link" data-route="mobile-app-development" data-cursor>
                 <span class="mm-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg></span>
                 <span class="mm-text"><b>Mobile App Development</b><small>Native iOS &amp; Android apps</small></span>
                 <span class="mm-arrow">→</span>
               </a>
-              <a class="mega-menu-link" data-route="android-development" data-cursor>
+              <a href="/android-development" class="mega-menu-link" data-route="android-development" data-cursor>
                 <span class="mm-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9.5a6 6 0 0 1 12 0V16H6V9.5z"/><line x1="8" y1="4.5" x2="7" y2="2.5"/><line x1="16" y1="4.5" x2="17" y2="2.5"/><circle cx="9.5" cy="9" r=".6" fill="currentColor" stroke="none"/><circle cx="14.5" cy="9" r=".6" fill="currentColor" stroke="none"/><line x1="4" y1="10" x2="4" y2="15"/><line x1="20" y1="10" x2="20" y2="15"/><line x1="8" y1="16" x2="8" y2="20"/><line x1="16" y1="16" x2="16" y2="20"/></svg></span>
                 <span class="mm-text"><b>Android Development</b><small>Native Kotlin, every device</small></span>
                 <span class="mm-arrow">→</span>
               </a>
-              <a class="mega-menu-link" data-route="ios-development" data-cursor>
+              <a href="/ios-development" class="mega-menu-link" data-route="ios-development" data-cursor>
                 <span class="mm-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2.5"/><line x1="10" y1="19" x2="14" y2="19"/></svg></span>
                 <span class="mm-text"><b>iOS Development</b><small>Crafted to Apple's own standard</small></span>
                 <span class="mm-arrow">→</span>
@@ -75,27 +75,27 @@ export const HEADER = `<header id="siteHeader">
             </div>
             <div class="mega-col" style="--sv:#4FD1FF;">
               <span class="mega-col-label">AI &amp; Automation</span>
-              <a class="mega-menu-link" data-route="ai-automation" data-cursor>
+              <a href="/ai-automation" class="mega-menu-link" data-route="ai-automation" data-cursor>
                 <span class="mm-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></span>
                 <span class="mm-text"><b>AI Automation</b><small>Workflows that run themselves</small></span>
                 <span class="mm-arrow">→</span>
               </a>
-              <a class="mega-menu-link" data-route="ai-chatbot" data-cursor>
+              <a href="/ai-chatbot" class="mega-menu-link" data-route="ai-chatbot" data-cursor>
                 <span class="mm-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-8.5 8.5 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8A8.5 8.5 0 0 1 12.5 3 8.5 8.5 0 0 1 21 11.5z"/></svg></span>
                 <span class="mm-text"><b>AI Chatbot</b><small>Support &amp; sales, handled instantly</small></span>
                 <span class="mm-arrow">→</span>
               </a>
-              <a class="mega-menu-link" data-route="ai-agent" data-cursor>
+              <a href="/ai-agent" class="mega-menu-link" data-route="ai-agent" data-cursor>
                 <span class="mm-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="16" height="12" rx="3"/><line x1="12" y1="2" x2="12" y2="8"/><circle cx="12" cy="2" r="1.4" fill="currentColor" stroke="none"/><circle cx="9" cy="14" r="1.2" fill="currentColor" stroke="none"/><circle cx="15" cy="14" r="1.2" fill="currentColor" stroke="none"/><line x1="9" y1="18" x2="15" y2="18"/></svg></span>
                 <span class="mm-text"><b>AI Agent</b><small>Reasons, decides, takes action</small></span>
                 <span class="mm-arrow">→</span>
               </a>
-              <a class="mega-menu-link" data-route="ai-powered-software-development" data-cursor>
+              <a href="/ai-powered-software-development" class="mega-menu-link" data-route="ai-powered-software-development" data-cursor>
                 <span class="mm-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="7" width="10" height="10" rx="1.5"/><rect x="10" y="10" width="4" height="4"/><line x1="12" y1="2" x2="12" y2="7"/><line x1="12" y1="17" x2="12" y2="22"/><line x1="2" y1="12" x2="7" y2="12"/><line x1="17" y1="12" x2="22" y2="12"/></svg></span>
                 <span class="mm-text"><b>AI-Powered Software Development</b><small>Intelligence built into the core</small></span>
                 <span class="mm-arrow">→</span>
               </a>
-              <a class="mega-menu-link" data-route="ai-solutions" data-cursor>
+              <a href="/ai-solutions" class="mega-menu-link" data-route="ai-solutions" data-cursor>
                 <span class="mm-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8L19 15z"/></svg></span>
                 <span class="mm-text"><b>AI Solutions</b><small>Strategy to production models</small></span>
                 <span class="mm-arrow">→</span>
@@ -103,17 +103,17 @@ export const HEADER = `<header id="siteHeader">
             </div>
             <div class="mega-col" style="--sv:#D4B26A;">
               <span class="mega-col-label">Specialized &amp; Growth</span>
-              <a class="mega-menu-link" data-route="seo" data-cursor>
+              <a href="/seo" class="mega-menu-link" data-route="seo" data-cursor>
                 <span class="mm-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><polyline points="8 12 10 9 13 13 15 8"/></svg></span>
                 <span class="mm-text"><b>SEO</b><small>Visibility that compounds</small></span>
                 <span class="mm-arrow">→</span>
               </a>
-              <a class="mega-menu-link" data-route="real-estate-software" data-cursor>
+              <a href="/real-estate-software" class="mega-menu-link" data-route="real-estate-software" data-cursor>
                 <span class="mm-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5L12 4l9 7.5"/><path d="M5 10v10h14V10"/><rect x="10" y="14" width="4" height="6"/></svg></span>
                 <span class="mm-text"><b>Real Estate Custom Software</b><small>Listing, CRM &amp; portfolio tools</small></span>
                 <span class="mm-arrow">→</span>
               </a>
-              <a class="mega-menu-link" data-route="learning-management-system" data-cursor>
+              <a href="/learning-management-system" class="mega-menu-link" data-route="learning-management-system" data-cursor>
                 <span class="mm-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4.5h6a4 4 0 0 1 4 4V20a3 3 0 0 0-3-3H2z"/><path d="M22 4.5h-6a4 4 0 0 0-4 4V20a3 3 0 0 1 3-3h7z"/></svg></span>
                 <span class="mm-text"><b>Learning Management System</b><small>Courses learners actually finish</small></span>
                 <span class="mm-arrow">→</span>
@@ -121,25 +121,25 @@ export const HEADER = `<header id="siteHeader">
               <div class="mega-cta-card">
                 <b>Not sure where to start?</b>
                 <p>Tell us the problem — we'll map it to the right service, or blend two or three.</p>
-                <a data-route="contact" data-cursor>Talk to the studio →</a>
+                <a href="/contact" data-route="contact" data-cursor>Talk to the studio →</a>
               </div>
             </div>
           </div>
           <div class="mega-menu-foot">
             <p>Sixteen disciplines, one intelligent studio — design, engineering, and AI under one roof.</p>
-            <a class="related-pill" data-route="services" data-cursor>View all services →</a>
+            <a href="/services" class="related-pill" data-route="services" data-cursor>View all services →</a>
           </div>
         </div>
       </li>
-      <li><a data-route="ai-solutions" data-cursor>AI Solutions</a></li>
-      <li><a data-route="work" data-cursor>Work</a></li>
-      <li><a data-route="case-studies" data-cursor>Case Studies</a></li>
-      <li><a data-route="blog" data-cursor>Blog</a></li>
-      <li><a data-route="process" data-cursor>Process</a></li>
-      <li><a data-route="about" data-cursor>About</a></li>
-      <li><a data-route="contact" data-cursor>Contact</a></li>
+      <li><a href="/ai-solutions" data-route="ai-solutions" data-cursor>AI Solutions</a></li>
+      <li><a href="/work" data-route="work" data-cursor>Work</a></li>
+      <li><a href="/case-studies" data-route="case-studies" data-cursor>Case Studies</a></li>
+      <li><a href="/blog" data-route="blog" data-cursor>Blog</a></li>
+      <li><a href="/process" data-route="process" data-cursor>Process</a></li>
+      <li><a href="/about" data-route="about" data-cursor>About</a></li>
+      <li><a href="/contact" data-route="contact" data-cursor>Contact</a></li>
     </ul>
-    <a class="btn btn-outline nav-cta" data-route="contact" data-cursor><span>Start a Project →</span></a>
+    <a href="/contact" class="btn btn-outline nav-cta" data-route="contact" data-cursor><span>Start a Project →</span></a>
     <button class="burger" id="burger" aria-label="Toggle menu"><span></span><span></span></button>
   </nav>
 </header>`;
@@ -158,33 +158,33 @@ export const MOBILE_MENU = `<div id="mobile-menu">
       </button>
       <div class="mobile-submenu-wrap" data-mobile-submenu="services">
         <ul class="mobile-submenu">
-          <li><a data-route="website-development">Website Design &amp; Development</a></li>
-          <li><a data-route="web-app-development">Web App Development</a></li>
-          <li><a data-route="mobile-app-development">Mobile App Development</a></li>
-          <li><a data-route="android-development">Android Development</a></li>
-          <li><a data-route="ios-development">iOS Development</a></li>
-          <li><a data-route="cross-platform-development">Cross-Platform Development</a></li>
-          <li><a data-route="software-development">Software Development</a></li>
-          <li><a data-route="mvp-development">MVP Development</a></li>
-          <li><a data-route="ai-automation">AI Automation</a></li>
-          <li><a data-route="ai-chatbot">Smart Chatbot Development</a></li>
-          <li><a data-route="ai-agent">AI Agent</a></li>
-          <li><a data-route="ai-powered-software-development">AI-Powered Software Development</a></li>
-          <li><a data-route="ai-solutions">AI Solutions</a></li>
-          <li><a data-route="seo">SEO</a></li>
-          <li><a data-route="real-estate-software">Real Estate Custom Software</a></li>
-          <li><a data-route="learning-management-system">Learning Management System</a></li>
-          <li><a class="mobile-submenu-all" data-route="services">View All Services →</a></li>
+          <li><a href="/website-development" data-route="website-development">Website Design &amp; Development</a></li>
+          <li><a href="/web-app-development" data-route="web-app-development">Web App Development</a></li>
+          <li><a href="/mobile-app-development" data-route="mobile-app-development">Mobile App Development</a></li>
+          <li><a href="/android-development" data-route="android-development">Android Development</a></li>
+          <li><a href="/ios-development" data-route="ios-development">iOS Development</a></li>
+          <li><a href="/cross-platform-development" data-route="cross-platform-development">Cross-Platform Development</a></li>
+          <li><a href="/software-development" data-route="software-development">Software Development</a></li>
+          <li><a href="/mvp-development" data-route="mvp-development">MVP Development</a></li>
+          <li><a href="/ai-automation" data-route="ai-automation">AI Automation</a></li>
+          <li><a href="/ai-chatbot" data-route="ai-chatbot">Smart Chatbot Development</a></li>
+          <li><a href="/ai-agent" data-route="ai-agent">AI Agent</a></li>
+          <li><a href="/ai-powered-software-development" data-route="ai-powered-software-development">AI-Powered Software Development</a></li>
+          <li><a href="/ai-solutions" data-route="ai-solutions">AI Solutions</a></li>
+          <li><a href="/seo" data-route="seo">SEO</a></li>
+          <li><a href="/real-estate-software" data-route="real-estate-software">Real Estate Custom Software</a></li>
+          <li><a href="/learning-management-system" data-route="learning-management-system">Learning Management System</a></li>
+          <li><a href="/services" class="mobile-submenu-all" data-route="services">View All Services →</a></li>
         </ul>
       </div>
     </li>
-    <li><a data-route="ai-solutions">AI Solutions</a></li>
-    <li><a data-route="work">Work</a></li>
-    <li><a data-route="case-studies">Case Studies</a></li>
-    <li><a data-route="blog">Blog</a></li>
-    <li><a data-route="process">Process</a></li>
-    <li><a data-route="about">About</a></li>
-    <li><a data-route="contact">Contact</a></li>
+    <li><a href="/ai-solutions" data-route="ai-solutions">AI Solutions</a></li>
+    <li><a href="/work" data-route="work">Work</a></li>
+    <li><a href="/case-studies" data-route="case-studies">Case Studies</a></li>
+    <li><a href="/blog" data-route="blog">Blog</a></li>
+    <li><a href="/process" data-route="process">Process</a></li>
+    <li><a href="/about" data-route="about">About</a></li>
+    <li><a href="/contact" data-route="contact">Contact</a></li>
   </ul>
 </div>`;
 export const TICKER = `<div class="cta-ticker">
@@ -233,7 +233,7 @@ export const FOOTER = `<footer>
       <div class="footer-brand">
         <p class="logo" style="font-size:22px;"><img class="logo-mark" src="/media/dws-logo-icon.png" alt="" aria-hidden="true"><span class="logo-text">Design World Studio</span></p>
         <p>An AI &amp; software development studio building intelligent digital products for ambitious businesses. Automate. Build. Scale.</p>
-        <a class="btn btn-primary" style="margin-top:32px;" data-route="contact" data-cursor><span>Start a Project →</span></a>
+        <a href="/contact" class="btn btn-primary" style="margin-top:32px;" data-route="contact" data-cursor><span>Start a Project →</span></a>
         <div class="footer-socials">
           <a href="#" aria-label="X (Twitter)" data-cursor><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2H22l-7.6 8.7L23.3 22h-6.9l-5.4-6.6L4.8 22H1.6l8.1-9.3L1 2h7l4.9 6.1L18.9 2Zm-1.2 18h1.9L7.4 3.9H5.4L17.7 20Z"/></svg></a>
           <a href="https://www.instagram.com/designworldstudi0" target="_blank" rel="noopener noreferrer" aria-label="Instagram" data-cursor><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a><a href="https://web.facebook.com/profile.php?id=61556130037043" target="_blank" rel="noopener noreferrer" aria-label="Facebook" data-cursor><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5 3.66 9.15 8.44 9.94v-7.03H7.9v-2.9h2.54V9.85c0-2.51 1.49-3.9 3.77-3.9 1.09 0 2.23.2 2.23.2v2.46h-1.26c-1.24 0-1.63.78-1.63 1.57v1.88h2.78l-.44 2.9h-2.34V22c4.78-.79 8.44-4.94 8.44-9.94Z"/></svg></a>
@@ -244,32 +244,32 @@ export const FOOTER = `<footer>
       <div class="footer-col">
         <label>Services</label>
         <ul>
-          <li><a data-route="website-development">Website Development</a></li>
-          <li><a data-route="mobile-app-development">Mobile App Development</a></li>
-          <li><a data-route="web-app-development">Web App Development</a></li>
-          <li><a data-route="ai-automation">AI Automation</a></li>
-          <li><a data-route="ai-agent">AI Agents</a></li>
+          <li><a href="/website-development" data-route="website-development">Website Development</a></li>
+          <li><a href="/mobile-app-development" data-route="mobile-app-development">Mobile App Development</a></li>
+          <li><a href="/web-app-development" data-route="web-app-development">Web App Development</a></li>
+          <li><a href="/ai-automation" data-route="ai-automation">AI Automation</a></li>
+          <li><a href="/ai-agent" data-route="ai-agent">AI Agents</a></li>
         </ul>
       </div>
       <div class="footer-col">
         <label>Solutions</label>
         <ul>
-          <li><a data-route="ai-chatbot">AI Chatbots</a></li>
-          <li><a data-route="real-estate-software">Real Estate Software</a></li>
-          <li><a data-route="learning-management-system">Learning Management Systems</a></li>
-          <li><a data-route="ai-powered-software-development">AI-Powered Software</a></li>
-          <li><a data-route="seo">SEO</a></li>
+          <li><a href="/ai-chatbot" data-route="ai-chatbot">AI Chatbots</a></li>
+          <li><a href="/real-estate-software" data-route="real-estate-software">Real Estate Software</a></li>
+          <li><a href="/learning-management-system" data-route="learning-management-system">Learning Management Systems</a></li>
+          <li><a href="/ai-powered-software-development" data-route="ai-powered-software-development">AI-Powered Software</a></li>
+          <li><a href="/seo" data-route="seo">SEO</a></li>
         </ul>
       </div>
       <div class="footer-col">
         <label>Studio</label>
         <ul>
-          <li><a data-route="about">About</a></li>
-          <li><a data-route="process">Process</a></li>
-          <li><a data-route="work">Portfolio</a></li>
-          <li><a data-route="case-studies">Case Studies</a></li>
-          <li><a data-route="blog">Blog</a></li>
-          <li><a data-route="contact">Contact</a></li>
+          <li><a href="/about" data-route="about">About</a></li>
+          <li><a href="/process" data-route="process">Process</a></li>
+          <li><a href="/work" data-route="work">Portfolio</a></li>
+          <li><a href="/case-studies" data-route="case-studies">Case Studies</a></li>
+          <li><a href="/blog" data-route="blog">Blog</a></li>
+          <li><a href="/contact" data-route="contact">Contact</a></li>
         </ul>
       </div>
       <div class="footer-col">
