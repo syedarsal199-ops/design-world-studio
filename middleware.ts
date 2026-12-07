@@ -17,7 +17,7 @@ import { NextRequest, NextResponse } from 'next/server';
  * node is. It filters ordinary traffic, not anyone who wants around it.
  */
 
-const BLOCKED_COUNTRIES: string[] = ['IN'];
+const BLOCKED_COUNTRIES: string[] = [];
 
 const CRAWLER_UA =
   /googlebot|bingbot|slurp|duckduckbot|baiduspider|yandexbot|applebot|facebookexternalhit|twitterbot|linkedinbot|petalbot|gptbot|claudebot|perplexitybot|ccbot|google-extended|chrome-lighthouse|vercel/i;
