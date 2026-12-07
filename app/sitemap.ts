@@ -22,6 +22,7 @@ const CONTENT_PAGES = [
   'blog-real-estate-website-platform-comparison-2026',
   'blog-real-estate-crm-development',
   'blog-real-estate-crm-comparison-2026',
+  'blog-real-estate-website-ada-compliance-2026',
   'blog-ai-agents-real-estate',
   'blog-ai-voice-agents-real-estate',
   'blog-ai-chatbots-vs-voice-agents-real-estate',

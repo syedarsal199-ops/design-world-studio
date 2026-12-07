@@ -46,6 +46,7 @@ const NAMES: Record<string, string> = {
   'blog-realtor-website-redesign-2026': 'Realtor Website Redesign',
   'blog-luxury-presence-vs-custom-website': 'Luxury Presence vs. Custom Website',
   'blog-real-estate-website-platform-comparison-2026': 'Website Platform Comparison',
+  'blog-real-estate-website-ada-compliance-2026': 'Website ADA Compliance',
   'blog-choosing-mobile-app-approach': 'Choosing Your Mobile Stack',
   'blog-choose-mobile-app-development-company': 'Choosing an App Development Company',
   'blog-mobile-app-development-nyc-california': 'App Development for NY & CA',
