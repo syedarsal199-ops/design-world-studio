@@ -1,5 +1,21 @@
 window.__bootSite = function(){
 
+// Honeypot field: invisible to people, but present in the DOM so form-scraping
+// bots fill it in. The contact route silently drops any submission that has it
+// set. Positioned off-screen rather than display:none, which some bots skip.
+(function(){
+  if (document.querySelector('[data-hp]')) return;
+  var hp = document.createElement('input');
+  hp.type = 'text';
+  hp.name = 'website';
+  hp.tabIndex = -1;
+  hp.autocomplete = 'off';
+  hp.setAttribute('data-hp', '1');
+  hp.setAttribute('aria-hidden', 'true');
+  hp.style.cssText = 'position:absolute;left:-9999px;top:auto;width:1px;height:1px;opacity:0;';
+  (document.body || document.documentElement).appendChild(hp);
+})();
+
 (function(){
   "use strict";
   var reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -1222,7 +1238,8 @@ window.__bootSite = function(){
         email: emailEl ? emailEl.value.trim() : '',
         company: companyEl ? companyEl.value.trim() : '',
         budget: activeBudget ? activeBudget.textContent.trim() : '',
-        message: messageEl ? messageEl.value.trim() : ''
+        message: messageEl ? messageEl.value.trim() : '',
+        website: (document.querySelector('[data-hp]') || {}).value || ''
       };
       if (!payload.name || !payload.email || !payload.message) {
         errBox.textContent = 'Please fill in your name, email, and a short message.';
@@ -1961,7 +1978,8 @@ window.__bootSite = function(){
         name: nameEl ? nameEl.value.trim() : '',
         email: emailEl ? emailEl.value.trim() : '',
         message: briefEl ? briefEl.value.trim() : '',
-        service: activePill ? activePill.getAttribute('data-service') : ''
+        service: activePill ? activePill.getAttribute('data-service') : '',
+        website: (document.querySelector('[data-hp]') || {}).value || ''
       };
       if (!payload.name || !payload.email || !payload.message) {
         if (errBox) {

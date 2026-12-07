@@ -14,6 +14,7 @@ export default function LeadPopup() {
   const [service, setService] = useState('Web Development');
   const [status, setStatus] = useState<'idle' | 'sending' | 'sent' | 'error'>('idle');
   const [error, setError] = useState<string | null>(null);
+  const [hp, setHp] = useState(''); // honeypot: only a bot fills this
 
   useEffect(() => {
     // Only ever show once per browser session (not once per page — this
@@ -57,6 +58,7 @@ export default function LeadPopup() {
           name,
           email,
           service,
+          website: hp, // honeypot - must stay empty
           message: message || `(No message provided — sent from the welcome popup, interested in ${service}.)`,
         }),
       });
@@ -94,6 +96,16 @@ export default function LeadPopup() {
             <p className="dws-popup-sub">Tell us a bit about it and we&rsquo;ll show you how we&rsquo;d approach it — no obligation.</p>
 
             <form onSubmit={handleSubmit} className="dws-popup-form">
+              <input
+                type="text"
+                name="website"
+                tabIndex={-1}
+                autoComplete="off"
+                aria-hidden="true"
+                value={hp}
+                onChange={(e) => setHp(e.target.value)}
+                style={{ position: 'absolute', left: '-9999px', width: 1, height: 1, opacity: 0 }}
+              />
               <div className="dws-popup-fields">
                 <input
                   type="text"
